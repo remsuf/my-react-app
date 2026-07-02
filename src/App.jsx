@@ -11,7 +11,7 @@ function App() {
         fontSize: '2rem',
         color: '#3b82f6'
       }}>
-      Hello World!
+      Hello World!!
     </div>
   )
 }
